@@ -1,0 +1,16 @@
+name: Feature request
+description: Ask for a platform, endpoint, field or workflow
+labels: [enhancement]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What are you trying to do?
+      description: The job you want done, and what you use today.
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: What would good look like?
+      description: The input you would give and the output you want back.

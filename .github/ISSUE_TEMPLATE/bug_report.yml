@@ -1,0 +1,21 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: input
+    id: request_id
+    attributes:
+      label: Request id
+      description: The `request_id` from the response, if there was one. Never paste your API key.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The package or skill version, and your OS and Node version if relevant.

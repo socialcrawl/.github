@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://www.socialcrawl.dev/docs
+    about: How every endpoint works, with its price.
+  - name: Account, credits or billing
+    url: mailto:socialcrawl@ridio.io
+    about: Email us about your account.
