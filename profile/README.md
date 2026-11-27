@@ -69,13 +69,6 @@ npx skills add socialcrawl/skills
 
 <br clear="right"/>
 
-### n8n node
-<a href="https://github.com/socialcrawl/socialcrawl-n8n"><img align="right" src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a>
-
-**[socialcrawl/socialcrawl-n8n](https://github.com/socialcrawl/socialcrawl-n8n)**: every SocialCrawl operation as an n8n community node, with its credit price inline.
-
-<br clear="right"/>
-
 ## Who builds with SocialCrawl
 
 - **Agent builders** who need live social context: research agents, creator search, social listening, competitor tracking.
