@@ -63,6 +63,8 @@ Every response carries `credits_used` and a `request_id`. A free quote tells you
 npx -y socialcrawl@latest init
 ```
 
+Until the first npm release, run it from GitHub: `npx -y github:socialcrawl/cli init`.
+
 <br clear="right"/>
 
 ### MCP server
