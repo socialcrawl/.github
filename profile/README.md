@@ -50,14 +50,18 @@ Every response carries `credits_used` and a `request_id`. A free quote tells you
 ### Workflows
 <a href="https://github.com/socialcrawl/workflows"><img align="right" src="https://img.shields.io/github/stars/socialcrawl/workflows?style=for-the-badge&logo=github&label=Stars&color=3C3201" alt="Stars"></a>
 
-**[socialcrawl/workflows](https://github.com/socialcrawl/workflows)**: agent skills that read social media for you and hand back a report with the raw data. What broke out this week on a topic, what TikTok, YouTube or Instagram rewards on a keyword, how two to five brands compare, what changed about a brand since last week, where a person or brand has accounts, and how a post is doing against its author's usual reach. Each post is measured against its own author's earlier posts, and every number links to the request behind it.
+**[socialcrawl/workflows](https://github.com/socialcrawl/workflows)**: agent skills that read social media for you and hand back a report with the raw data. What broke out this week on a topic, what TikTok, YouTube or Instagram rewards on a keyword, how two to five brands compare, what changed about a brand since last week, where a person or brand has accounts, and how a post is doing against its author's usual reach. Each post is measured against its own author's earlier posts, and every number links to the request behind it. Each skill is named `socialcrawl-<task>` and installs beside the API skill.
+
+```bash
+npx skills add socialcrawl/workflows
+```
 
 <br clear="right"/>
 
 ### CLI
 <a href="https://github.com/socialcrawl/cli"><img align="right" src="https://img.shields.io/github/stars/socialcrawl/cli?style=for-the-badge&logo=github&label=Stars&color=3C3201" alt="Stars"></a>
 
-**[socialcrawl/cli](https://github.com/socialcrawl/cli)**: one command sets your key and installs the workflows into Claude Code, Cursor, Codex and the other agents it finds. Then run any workflow from your agent in plain words, or from a terminal.
+**[socialcrawl/cli](https://github.com/socialcrawl/cli)**: the `socialcrawl` command the workflow skills run. `init` sets your key and installs the skills into Claude Code, Cursor, Codex and the other agents it finds. Then run any workflow from your agent in plain words, or from a terminal.
 
 ```bash
 npx -y socialcrawl@latest init
@@ -76,10 +80,10 @@ npx -y socialcrawl-mcp
 
 <br clear="right"/>
 
-### Agent skill
+### API skill
 <a href="https://github.com/socialcrawl/skills"><img align="right" src="https://img.shields.io/github/stars/socialcrawl/skills?style=for-the-badge&logo=github&label=Stars&color=3C3201" alt="Stars"></a>
 
-**[socialcrawl/skills](https://github.com/socialcrawl/skills)**: teaches Claude Code, Cursor, Codex and 40 other agents every endpoint and its price.
+**[socialcrawl/skills](https://github.com/socialcrawl/skills)**: the `socialcrawl` skill. It teaches Claude Code, Cursor, Codex and 40 other agents every endpoint and its price, for one API call at a time.
 
 ```bash
 npx skills add socialcrawl/skills
