@@ -47,6 +47,24 @@ Every response carries `credits_used` and a `request_id`. A free quote tells you
 
 <br clear="right"/>
 
+### Workflows
+<a href="https://github.com/socialcrawl/workflows"><img align="right" src="https://img.shields.io/github/stars/socialcrawl/workflows?style=for-the-badge&logo=github&label=Stars&color=3C3201" alt="Stars"></a>
+
+**[socialcrawl/workflows](https://github.com/socialcrawl/workflows)**: agent skills that read social media for you and hand back a report with the raw data. What broke out this week on a topic, what TikTok, YouTube or Instagram rewards on a keyword, how two to five brands compare, what changed about a brand since last week, where a person or brand has accounts, and how a post is doing against its author's usual reach. Each post is measured against its own author's earlier posts, and every number links to the request behind it.
+
+<br clear="right"/>
+
+### CLI
+<a href="https://github.com/socialcrawl/cli"><img align="right" src="https://img.shields.io/github/stars/socialcrawl/cli?style=for-the-badge&logo=github&label=Stars&color=3C3201" alt="Stars"></a>
+
+**[socialcrawl/cli](https://github.com/socialcrawl/cli)**: one command sets your key and installs the workflows into Claude Code, Cursor, Codex and the other agents it finds. Then run any workflow from your agent in plain words, or from a terminal.
+
+```bash
+npx -y socialcrawl@latest init
+```
+
+<br clear="right"/>
+
 ### MCP server
 <a href="https://github.com/socialcrawl/mcp"><img align="right" src="https://img.shields.io/github/stars/socialcrawl/mcp?style=for-the-badge&logo=github&label=Stars&color=3C3201" alt="Stars"></a>
 
